@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> ‘€Ì· «·„·› «·’Ê Ì</title>
+    <style>
+        body {
+            background-color: #f0e0b9; /* »ÌÃ ›« Õ */
+            color: #333; /* ‰’ »·Ê‰ —„«œÌ €«„ﬁ */
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 600px;
+            padding: 20px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        audio {
+            width: 100%;
+            background-color: #b5b5b5; /* «··Ê‰ «·—„«œÌ «·√‰Ìﬁ ··„‘€· */
+            border-radius: 5px;
+        }
+
+        .qr-code {
+            margin-top: 20px;
+        }
+
+        .qr-code img {
+            width: 120px;
+            height: 120px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>«” „⁄ ≈·Ï «·„·› «·’Ê Ì</h1>
+    <audio controls>
+        <source src="https://archive.org/download/audio.mp3_20250810/audio.mp3.mp3" type="audio/mp3">
+        „ ’›Õﬂ ·« Ìœ⁄„  ‘€Ì· «·’Ê .
+    </audio>
+    
+    <div class="qr-code">
+        <h3>„”Õ «·ﬂÊœ ··Ê’Ê· ≈·Ï «·„·›</h3>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?data=https://archive.org/download/audio.mp3_20250810/audio.mp3.mp3&size=150x150" alt="QR Code">
+    </div>
+</div>
+
+</body>
+</html>
